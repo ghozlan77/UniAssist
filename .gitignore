@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+models/*.joblib
+models/*.png
+models/*.csv
+models/evaluation.json
+models/model_metadata.json

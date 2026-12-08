@@ -1,0 +1,276 @@
+{
+  "university": "Northbridge University",
+  "note": "All institutions, offices, dates, fees, and policies in this dataset are fictional examples.",
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Hey, can you help me",
+        "Hello UniAssist",
+        "Hi, I have a question",
+        "Greetings",
+        "Is anyone available to help",
+        "How are you today",
+        "Hey there",
+        "Good day",
+        "I need some university information",
+        "Can I ask you something",
+        "Hi assistant",
+        "Hello, student services",
+        "Are you online",
+        "I would like some help please",
+        "Nice to meet you"
+      ],
+      "responses": [
+        "Hello! I'm UniAssist, your Northbridge University guide. What would you like to know?",
+        "Hi there! I can help with admissions, courses, exams, fees, campus facilities, and student services.",
+        "Welcome to UniAssist! Ask me a university question whenever you're ready."
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "How do I apply to Northbridge University",
+        "What are the admission requirements",
+        "When is the application deadline",
+        "Where can I submit my university application",
+        "What documents do I need for admission",
+        "Can international students apply",
+        "How can I check my application status",
+        "Is there an application fee",
+        "What grades do I need to get admitted",
+        "Does Northbridge accept transfer students",
+        "How do I apply for an undergraduate degree",
+        "Where can I find the admissions form",
+        "When will admission decisions be released",
+        "Are campus tours available for applicants",
+        "Can I visit the admissions office",
+        "Do you require recommendation letters",
+        "How do I send my school transcript",
+        "Is there an entrance examination",
+        "What is the first year application process",
+        "Can I defer my offer of admission"
+      ],
+      "responses": [
+        "Northbridge applications are submitted through the fictional Applicant Portal. The sample priority deadline is March 15; check the portal for your program's document checklist.",
+        "Applicants generally provide a completed form, school transcripts, and a short personal statement. The Admissions Office can explain program-specific requirements.",
+        "You can review your application status in the Applicant Portal. For this fictional university, decisions are usually posted within four weeks after a complete application."
+      ]
+    },
+    {
+      "tag": "registration",
+      "patterns": [
+        "When does course registration open",
+        "How can I register for classes",
+        "Where do I add a course",
+        "How do I drop a class",
+        "Can I change my course selection",
+        "What is the deadline to enroll in courses",
+        "How do I join a full class",
+        "Where can I see my registered courses",
+        "How many credits may I take this term",
+        "I need help with class enrollment",
+        "How do I withdraw from a course",
+        "Can an adviser help me choose modules",
+        "What does a registration hold mean",
+        "How can I resolve an enrollment hold",
+        "When is the add drop period",
+        "How do I register for a laboratory section",
+        "Can I switch to another tutorial group",
+        "Where is the course catalog",
+        "Do I need adviser approval to enroll",
+        "How do waitlists work for classes"
+      ],
+      "responses": [
+        "For the fictional fall term, course registration opens on July 20 in the Student Portal. Meet with your academic adviser first if your program requires approval.",
+        "Use the Student Portal's Course Planner to add or drop classes. The sample add/drop period ends on the second Friday of term.",
+        "If a course is full, join its waitlist in the portal and contact your department for help. Never share your password with anyone offering to register for you."
+      ]
+    },
+    {
+      "tag": "academics",
+      "patterns": [
+        "What academic programs does Northbridge offer",
+        "Does the university have a computer science degree",
+        "Which majors can I study",
+        "Tell me about the biology program",
+        "What courses are offered in engineering",
+        "Is there a business administration program",
+        "Where can I find course descriptions",
+        "How long is the psychology degree",
+        "Does Northbridge offer online courses",
+        "Can I minor in environmental studies",
+        "What subjects are included in data science",
+        "Which departments are at the university",
+        "How do I choose a major",
+        "Can I change my academic program",
+        "What are the graduation requirements",
+        "Is a language course available",
+        "Where can I find the academic catalog",
+        "Does the university offer graduate programs",
+        "What is the difference between a major and a minor",
+        "Can I take an elective outside my department"
+      ],
+      "responses": [
+        "Northbridge's fictional catalog includes programs in computing, business, engineering, life sciences, and arts. Browse the Academic Catalog for course descriptions and prerequisites.",
+        "Program length and requirements vary. The sample bachelor's degrees are designed for four years of full-time study; an academic adviser can help map your courses.",
+        "You can explore majors, minors, and electives in the Academic Catalog. Program changes are requested through your department and may require adviser approval."
+      ]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "When do final exams start",
+        "Where can I find the exam timetable",
+        "How do I check my exam schedule",
+        "What is the midterm examination date",
+        "Where are examination rooms posted",
+        "Can I request a different exam time",
+        "What should I do if I miss an exam",
+        "When will exam results be available",
+        "How do I apply for exam accommodations",
+        "Is there a study period before finals",
+        "Where can I find the academic calendar",
+        "How long are final exam sessions",
+        "What is the resit exam policy",
+        "Can I bring a calculator to the exam",
+        "How do I report a timetable conflict",
+        "When are grades released",
+        "Where is the exam office",
+        "Do online courses have scheduled exams",
+        "How can I prepare for the exam week",
+        "Are exams held on weekends"
+      ],
+      "responses": [
+        "The sample fall exam period at Northbridge runs December 8–19. Your exact room and time appear in the Student Portal timetable.",
+        "Exam schedules are published in the Student Portal about three weeks before exams. Report a timetable conflict to the Registrar's Office promptly.",
+        "For a missed exam or accommodation request, contact the Registrar and your instructor as soon as possible. Rules depend on the reason and course."
+      ]
+    },
+    {
+      "tag": "tuition_scholarships",
+      "patterns": [
+        "How much is tuition at Northbridge",
+        "What are the tuition fees per semester",
+        "Are scholarships available for students",
+        "How do I apply for a merit scholarship",
+        "Does the university offer financial aid",
+        "When is the tuition payment deadline",
+        "Can I pay my fees in installments",
+        "Where can I view my student account balance",
+        "Are there scholarships for international students",
+        "What grants can undergraduate students apply for",
+        "How do I contact the financial aid office",
+        "Is there an application fee waiver",
+        "What does the tuition include",
+        "Can I get a payment plan",
+        "When are scholarship applications due",
+        "Are work study positions available",
+        "How do I appeal a financial aid decision",
+        "Where can I find the fee schedule",
+        "Does Northbridge have need based assistance",
+        "Will my scholarship renew next year"
+      ],
+      "responses": [
+        "Northbridge is fictional; its sample tuition is listed in the Student Portal fee schedule and varies by program and residency. Contact Student Finance for a personal estimate.",
+        "The fictional Northbridge Merit Award considers academic achievement. Submit the scholarship form by April 1 through the Financial Aid section of the portal.",
+        "Payment plans and need-based assistance may be available through Student Finance. Check your account portal for current deadlines and never send payment details in chat."
+      ]
+    },
+    {
+      "tag": "campus_facilities",
+      "patterns": [
+        "Where is the university library",
+        "What time does the library close",
+        "Are there computer labs on campus",
+        "Where can I find a quiet study space",
+        "Is there a health clinic at the university",
+        "Where is the campus gym",
+        "Does Northbridge have a student cafeteria",
+        "Where can I print documents on campus",
+        "Is campus Wi Fi available",
+        "How do I get a campus parking permit",
+        "Where is the student center",
+        "Are there accessible entrances to the library",
+        "Does the campus have a bookstore",
+        "Where can I borrow a laptop",
+        "How do I book a study room",
+        "Are sports facilities open to all students",
+        "Where can I find the campus map",
+        "Is there a shuttle between campus buildings",
+        "Where are the science laboratories",
+        "Can visitors use the university library"
+      ],
+      "responses": [
+        "The Northbridge Library is in the fictional Learning Commons, Building A. Sample hours are 8 a.m.–10 p.m. on weekdays; check the library desk for holiday hours.",
+        "Campus facilities include a library, computer labs, a student center, a small clinic, and recreation spaces. The campus map in the Student Portal shows each building.",
+        "Study rooms can be reserved through the Library page. For accessibility, equipment, or opening-hour questions, contact the relevant campus service desk."
+      ]
+    },
+    {
+      "tag": "student_support",
+      "patterns": [
+        "How can I contact my academic adviser",
+        "Where can I get student counseling",
+        "Is there mental health support on campus",
+        "How do I get help with study skills",
+        "Who can help me with a personal problem",
+        "Where is the student support office",
+        "Can international students get advice",
+        "How do I report a campus safety concern",
+        "Is there a career center for students",
+        "Where can I find tutoring",
+        "How do I request disability accommodations",
+        "Can someone help me find housing",
+        "What support is available for new students",
+        "How do I talk to a financial adviser",
+        "Where can I get help with writing",
+        "Is there a peer mentoring program",
+        "How can I contact the student help desk",
+        "What should I do if I feel unsafe on campus",
+        "Does the university have career counseling",
+        "Can I get language learning support"
+      ],
+      "responses": [
+        "The fictional Student Support Hub provides academic advising and can connect you with an academic adviser, tutoring, accessibility services, and peer mentoring. Book an appointment through the Student Portal.",
+        "For wellbeing or counseling support, contact the Northbridge Wellbeing Center directly. If you are in immediate danger, contact local emergency services.",
+        "The Student Help Desk can direct you to housing, career, writing, and international-student services. Include your student ID only through the university's secure portal."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Goodbye",
+        "Bye for now",
+        "See you later",
+        "Thanks, that is all",
+        "Thank you for your help",
+        "I appreciate the information",
+        "That answers my question",
+        "Have a nice day",
+        "I am done for now",
+        "Talk to you later",
+        "Thanks UniAssist",
+        "That is everything I needed",
+        "Catch you later",
+        "I will check the portal",
+        "Thanks for the guidance",
+        "Good night",
+        "Enjoy your day",
+        "I have no more questions",
+        "This was helpful, goodbye",
+        "See you next time"
+      ],
+      "responses": [
+        "You're welcome! Good luck with your studies at Northbridge University.",
+        "Happy to help. Have a great day, and come back whenever you have another university question.",
+        "Thanks for chatting with UniAssist. Remember to verify important details with the relevant university office."
+      ]
+    }
+  ]
+}
